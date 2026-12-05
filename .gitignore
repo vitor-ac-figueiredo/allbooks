@@ -1,1 +1,11 @@
+# Ignorar instalacao do node
 node_modules
+
+# Ignorar arquivos temporarios
+*.tmp
+
+# Ignorar arquivos de log
+*.log
+
+# Ignorar arquivos de configuracao especificios do ambiente
+.env
