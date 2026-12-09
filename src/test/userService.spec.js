@@ -3,16 +3,16 @@ const { usuarioExiste, emailExiste } = require('../services/userService');
 const { testeDB } = require('../config/database');
 
 describe('Testando função emailExiste de userService', () => {
-    it('deve retornar FALSE para email invalido', () => {
+    it('Given email invalido When emailExiste() Then deve retornar FALSE', () => {
         const email = 'invalido@mail.com';
         expect(emailExiste(email, testeDB)).toBe(false);
     });
-    it('deve retornar FALSE para email inexistente', () => {
+    it('Given email inexistente When emailExiste() Then deve retornar FALSE', () => {
         const email = undefined;
         expect(emailExiste(email, testeDB)).toBe(false);
     });
 
-    it('deve retornar FALSE para email vazio', () => {
+    it('Given email vazio When emailExiste() Then deve retornar FALSE', () => {
         const email = '';
         expect(emailExiste(email, testeDB)).toBe(false);
     });
