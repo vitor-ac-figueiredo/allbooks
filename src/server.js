@@ -20,4 +20,6 @@ server.use(router) //rotas na prota 3000
 server.listen(8000, () => {
   console.log("Welcome to API for AllBooks");
   console.log("API available though url http://localhost:8000")
+  console.log("Sejam bem vindos a API do AllBooks");
+  console.log("API disponível através desta url http://localhost:8000")
 })
